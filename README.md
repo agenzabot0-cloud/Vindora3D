@@ -11,5 +11,5 @@ or Moon
 ```
 you can download the webModules for haxe using Luau
 ```Luau
-['github.com/agenzabot0-cloud/Vindora3D/tree/webModules']
+['github.com/agenzabot0-cloud/Vindora3D/tree/main/webModules']
 ```
