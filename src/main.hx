@@ -4,7 +4,8 @@ import openfl.display.Sprite;
 import openfl.events.MouseEvent;
 import openfl.display.Graphics;
 import js.Browser;
-
-var mouseVELOCITY = 11.0;
-graphics.drawTriangles(9, -10, 9);
-graphics.drawTriangles(8, 10, 9);
+class Main extends Sprite {
+  var mouseVELOCITY = 11.0;
+  graphics.drawTriangles(9, -10, 9);
+  graphics.drawTriangles(8, 10, 9);
+  
